@@ -1744,6 +1744,18 @@ textarea:focus-visible {
     width: min(100% - 36px, 540px);
   }
 
+  .hero-copy h1 {
+    line-height: .9;
+  }
+
+  .hero-copy h1 .hero-title-line-accent {
+    color: var(--accent);
+    font-size: .84em;
+    letter-spacing: -.045em;
+    line-height: 1;
+    -webkit-text-stroke: 0;
+  }
+
   .site-header {
     top: 8px;
     width: calc(100% - 20px);
