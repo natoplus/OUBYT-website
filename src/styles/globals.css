@@ -377,6 +377,7 @@ textarea:focus-visible {
 }
 
 .hero-copy h1 .hero-title-line-primary {
+  padding-right: .1em;
   color: var(--paper);
   -webkit-text-stroke: 0;
 }
